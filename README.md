@@ -30,8 +30,8 @@ O sistema será desenvolvido no contexto de um cinema, permitindo que os usuári
 
 - 📅 **Data de criação:** 02/12/2026
 - 🚧 **Status:** Em desenvolvimento
-- 📁 **Repositório:** [Projeto-Final-Web](https://github.com/MatFign1/Projeto-Final-Web)
-- 🌍 **GitHub Pages:** [Acessar aplicação](https://matfign1.github.io/Projeto-Final-Web/)
+- 📁 **Repositório:** [Projeto-Final-Web](https://github.com/MatFign1/projeto-final-web1)
+- 🌍 **GitHub Pages:** [Acessar aplicação](https://matfign1.github.io/projeto-final-web1/)
 
 ## 📁 Estrutura de Pastas
 
