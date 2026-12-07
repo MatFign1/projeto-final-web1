@@ -55,3 +55,4 @@ Por meio da aplicação, o usuário poderá visualizar um mapa de assentos, iden
 | 📅 Data | 📝 Alteração realizada | 🎯 Motivo |
 |---|---|---|
 | 04/12/2026 | Criação do documento DRI | Registrar os requisitos iniciais do Cine GAMA. |
+| 07/12/2026 | Criação do primeiro Wireframe | Definir inicialmente o layout do site.
