@@ -7,11 +7,11 @@
 - 🎥 **Nome da aplicação:** Cine GAMA
 - 🍿 **Contexto escolhido:** Sistema web de seleção e reserva de assentos em um cinema.
 - 📅 **Data de criação:** 04/12/2026
-- 🔄 **Data da última atualização:** 04/12/2026
+- 🔄 **Data da última atualização:** 08/12/2026
 
 ### 👥 Integrantes e responsabilidades
 
-| 👤 Nome do integrante | 🐙 Usuário do GitHub | 💼 Responsabilidade principal |
+| 👤 Nome de integrante | 🐙 Usuário no GitHub | 💼 Responsabilidade principal |
 |---|---|---|
 | Matheus Figueredo de Oliveira Maciel | @MatFign1 | HTML e GitHub |
 | Davi Cardoso Guimarães | @DaviCardoso07 | CSS |
@@ -20,7 +20,9 @@
 
 ## 📝 2. Descrição da aplicação
 
-O Cine GAMA é uma aplicação web desenvolvida com o objetivo de simular a seleção e a reserva de assentos em um cinema. O sistema tem como público-alvo pessoas que desejam visualizar os lugares disponíveis em uma sala de cinema e escolher seus assentos de forma simples e organizada.
+O Cine GAMA é uma aplicação web desenvolvida com o objetivo de simular a seleção e a reserva de assentos em um cinema.
+
+O sistema tem como público-alvo pessoas que desejam visualizar os lugares disponíveis em uma sala de cinema e escolher seus assentos de forma simples e organizada.
 
 Por meio da aplicação, o usuário poderá visualizar um mapa de assentos, identificar quais estão disponíveis ou ocupados, selecionar e desmarcar lugares por meio de cliques e visualizar os assentos escolhidos. Além disso, será possível realizar uma simulação de confirmação da reserva, permitindo que o usuário tenha uma experiência semelhante à de um sistema real de compra de ingressos.
 
@@ -54,5 +56,6 @@ Por meio da aplicação, o usuário poderá visualizar um mapa de assentos, iden
 
 | 📅 Data | 📝 Alteração realizada | 🎯 Motivo |
 |---|---|---|
-| 04/12/2026 | Criação do documento DRI | Registrar os requisitos iniciais do Cine GAMA. |
-| 07/12/2026 | Criação do primeiro Wireframe | Definir inicialmente o layout do site.
+| 04/12/2026 | Criação do documento DRI. | Registrar os requisitos iniciais do Cine GAMA. |
+| 07/12/2026 | Criação do primeiro Wireframe. | Definir inicialmente o layout do site.
+| 08/12/2026 | Criação do html e do css iniciais. | Criar inicialmente o site e uma base para o javascript.

@@ -1,0 +1,42 @@
+html {
+    background-color: rgb(44, 38, 38);
+}
+
+p, li {
+    color: white;
+}
+
+#cor_titulo {
+    color: rgb(252, 104, 19);
+}
+
+.cor_filme {
+    color: #E50914;
+}
+.sessao_especial{
+    color: #10B981;
+}
+
+.filmes{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border: solid;
+    border-color: rgb(252, 104, 19);
+    border-radius: 50px;
+}
+
+.botao_filme{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 150px;
+    color: white;
+    background-color: red;
+    border: solid;
+    border-color: red;
+    border-radius: 50px;
+}
