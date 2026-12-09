@@ -60,3 +60,4 @@ Por meio da aplicação, o usuário poderá visualizar um mapa de assentos, iden
 | 07/12/2026 | Criação do primeiro Wireframe. | Definir inicialmente o layout do site. |
 | 08/12/2026 | Criação do html e do css iniciais. | Criar inicialmente o site e uma base para o javascript. |
 | 09/12/2026 | Criação da pasta img | Criação da pasta img com as imagens do html |
+| 09/12/2026 | Criação do planejamento Javascript. | Definir inicialmente a implementação Javascript no projeto. |
