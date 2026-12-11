@@ -72,40 +72,43 @@ nav a:active {
 }
 
 #catalogo_filmes {
-    display: flex;
-    gap: 20px;             
-    justify-content: center; 
-    flex-wrap: wrap; 
-    flex-direction: row;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: stretch;
+   gap: 20px;
 }
 
 .filmes{
-    display:flex;
+    display: flex;
     flex-direction: column;
-    justify-content: center;
-    text-align: center;
+    justify-content: space-between;
     align-items: center;
-    border: solid;
-    border-color: rgb(252, 104, 19);
-    color: #1F1B1D;
-    background-color: #1F1B1D;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-    gap: 8px;
-    border-radius: 50px;
+    text-align: center;
+    width: 240px;
+    min-height: 360px;
     padding: 20px;
-    width: 220px;
+    border: 2px solid rgb(252, 104, 19);
+    border-radius: 28px;
+    background-color: #1F1B1D;
     box-sizing: border-box;
+    gap: 10px;
 }
 
 .filmes img {
+    width: 150px;
+    height: 210px;
+    object-fit: cover;
     border-radius: 12px;
 }
 
 .filmes h3, .filmes p {
-    margin: 4px 0;
+    margin: 0;
 }
 
-
+.filmes .botao_filme {
+    margin-top: auto;
+}
 
 .botao_filme{
     display: inline-flex;
@@ -136,57 +139,56 @@ nav a:active {
     align-items: center;
     gap: 10px;
     margin-top: 16px;
+    overflow-x: auto;
+    padding-bottom: 8px;
 }
 
 .fileiras{
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 90px repeat(10, 48px);
     align-items: center;
-    justify-content: center;
     gap: 6px;
 }
 
 #sala h3 {
     color: #FFFFFF;
-    width: 90px;
-    margin: 0 8px 0 0;
+    margin: 0;
     font-size: 1rem;
+    text-align: left;
 }
 
 .disponivel {
-    background-color: #1E8E5A; 
+    background-color: #1E8E5A;
     color: #FFFFFF;
     border: 1px solid #2EB878;
-    border-radius: 10px;
-    padding: 8px 10px;
-    margin: 4px;
-    min-width: 44px;
+}
+
+.disponivel, .ocupado{
+    width: 48px;
+    height: 36px;
+    padding: 0;
+    margin: 0;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .disponivel:hover, .disponivel:focus {
     background-color: rgb(45, 77, 216);
     border-color: rgb(252, 104, 19);
-    transform: translateY(-2px);
 }
 
 .ocupado {
-    background-color: #E50914; 
+    background-color: #E50914;
     color: #FFFFFF;
     border: 1px solid #E50914;
-    border-radius: 10px;
-    padding: 8px 10px;
-    margin: 4px;
-    min-width: 44px;
-    cursor: pointer;
-    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 .ocupado:hover, .ocupado:focus {
     background-color: #E50914;
-    border-color: rgb(252, 104, 19);
-    transform: translateY(-2px);
+    border-color: #E50914;
 }
 
 #legendas {
