@@ -62,4 +62,5 @@ Por meio da aplicação, o usuário poderá visualizar um mapa de assentos, iden
 | 09/12/2026 | Criação da pasta img | Criação da pasta img com as imagens do html |
 | 09/12/2026 | Criação do planejamento Javascript. | Definir inicialmente a implementação Javascript no projeto. |
 | 10/12/2026 | Atualizando o css | Atualizando o css |
-| 10/12/2026 | Atualizado planejamento javascript | Redefinir responsável pelos RF02 e RF03.
+| 10/12/2026 | Atualizado planejamento javascript | Redefinir responsável pelos RF02 e RF03.|
+| 11/12/2026 | Atualizando css e fazendo pequenos ajustes no html | Alinhando o catálogo de filmes e fileiras do css e fazendo pequenas alterações no html |
