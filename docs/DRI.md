@@ -7,7 +7,7 @@
 - 🎥 **Nome da aplicação:** Cine GAMA
 - 🍿 **Contexto escolhido:** Sistema web de seleção e reserva de assentos em um cinema.
 - 📅 **Data de criação:** 04/12/2026
-- 🔄 **Data da última atualização:** 10/12/2026
+- 🔄 **Data da última atualização:** 11/12/2026
 
 ### 👥 Integrantes e responsabilidades
 
@@ -64,3 +64,4 @@ Por meio da aplicação, o usuário poderá visualizar um mapa de assentos, iden
 | 10/12/2026 | Atualizando o css | Atualizando o css |
 | 10/12/2026 | Atualizado planejamento javascript | Redefinir responsável pelos RF02 e RF03.|
 | 11/12/2026 | Atualizando css e fazendo pequenos ajustes no html | Alinhando o catálogo de filmes e fileiras do css e fazendo pequenas alterações no html |
+| 11/12/2026 | Feito primeiro relatório de testes | Testar os Requerimentos funcionais RF01, RF02 e RF03. |
